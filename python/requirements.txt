@@ -1,0 +1,4 @@
+solana>=0.34.0
+solders>=0.21.0
+bip_utils>=2.9.0
+tqdm>=4.66.0
